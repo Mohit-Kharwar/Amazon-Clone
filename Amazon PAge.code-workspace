@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "Amazon PAge",
+			"path": "."
+		},
+		{
+			"name": "tenorshare",
+			"path": "../tenorshare"
+		}
+	],
+	"settings": {}
+}
